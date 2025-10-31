@@ -19,16 +19,13 @@ export default function Header({ locale, dict }: HeaderProps) {
 
   const navItems = [
     { label: dict.navigation.home, id: "hero", href: "/" },
-
-    { label: dict.navigation.agent_as_company, id: "agent-as-company", href: "/"},
-    { label: dict.navigation.micro_ai_saas, id: "ai-saas", href: "/"},
-    { label: dict.navigation.bodhi, id: "bodhi-protocol", href: "/"},
   ];
 
   const externalNavItems = [
-    { label: dict.navigation.tokens, href: "https://optimistic.etherscan.io/token/0xe6c480E8B6D668626671F2630D19D8c49F92Ad62#balances" },
-    { label: dict.navigation.twitter, href: "https://x.com/rootMUD" },
-    { label: dict.navigation.telegram, href: "https://t.me/rootMUD" },
+    { label: dict.navigation.round_1, href: "https://build.bewater.pro/zh/campaigns/9Kx7-BeWater-Monthly-Hackathon" },
+    { label: dict.navigation.round_2, href: "https://build.bewater.pro/zh/campaigns/UKxp-BeWater-Monthly-Hackathon-0x02" },
+    { label: dict.navigation.alice, href: "TODO" },
+    { label: dict.navigation.twitter, href: "https://x.com/0xleeduckgo" },
   ];
 
   const renderNavItem = (item: {
@@ -129,12 +126,12 @@ export default function Header({ locale, dict }: HeaderProps) {
               className="flex items-center space-x-2 hover:scale-105 transition-transform duration-300"
             >
               <img
-                src="/favicon.ico"
-                alt="rMUD Logo"
+                src="/logo.png"
+                alt="Hackathon Logo"
                 className="w-8 h-8 rounded-lg"
               />
               <h1 className="text-xl lg:text-2xl font-bold tech-heading text-primary min-w-[10rem] lg:min-w-[12rem]">
-                - rootMUD DAO -
+                - AI DimSum Hackathon -
               </h1>
             </Link>
           </div>

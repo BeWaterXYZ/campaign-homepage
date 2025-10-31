@@ -1,9 +1,10 @@
-export const defaultLocale = 'en';
-export const locales = ['en', 'zh'] as const;
+// HINT: the default locale is set here.
+export const defaultLocale = 'zh';
+export const locales = ['zh'] as const;
 export type Locale = typeof locales[number];
 
 export const localeNames: Record<Locale, string> = {
-  en: 'English',
+  // en: 'English',
   zh: '中文',
 };
 

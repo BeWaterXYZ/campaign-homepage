@@ -28,7 +28,17 @@ export default function HeroContent({ dict }: HeroContentProps) {
           {/* 第二行：副标题 */}
           <FadeInUp delay={0.3}>
             <h2 className="text-base lg:text-xl font-bold text-base-content mb-6 leading-tight">
-              {dict.hero.subtitle}
+              {dict.hero.subtitle.split('\n').map((line, index) => (
+                <span key={index}>
+                  {line.split(/(\*\*.*?\*\*)/).map((part, partIndex) => {
+                    if (part.startsWith('**') && part.endsWith('**')) {
+                      return <strong key={partIndex}>{part.slice(2, -2)}</strong>;
+                    }
+                    return part;
+                  })}
+                  {index < dict.hero.subtitle.split('\n').length - 1 && <br />}
+                </span>
+              ))}
             </h2>
           </FadeInUp>
           
@@ -68,9 +78,14 @@ export default function HeroContent({ dict }: HeroContentProps) {
           {/* 按钮组 */}
           <FadeInUp delay={0.7}>
             <div className="flex gap-4 flex-wrap">
-              <a href="#agent-as-company" className="btn btn-primary btn-base group relative overflow-hidden btn-shimmer">
+              <a href="#latest-summary" className="btn btn-primary btn-base group relative overflow-hidden btn-shimmer">
+                🤔&nbsp;&nbsp;
+                {dict.hero.latestSummary}
+              </a>
+              &nbsp;&nbsp;
+              <a href="https://search.aidimsum.com/appStore" target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-base group relative overflow-hidden btn-shimmer">
                 <Rocket className="w-5 h-5 mr-2 group-hover:rotate-12 transition-transform duration-300" />
-                {dict.hero.getStarted}
+                {dict.hero.appStore}
               </a>
             </div>
           </FadeInUp>

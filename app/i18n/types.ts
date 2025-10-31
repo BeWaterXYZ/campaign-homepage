@@ -7,6 +7,9 @@ export interface Dictionary {
     twitter: string;
     telegram: string;
     tokens: string;
+    round_1: string;
+    round_2: string;
+    alice: string;
   };
   hero: {
     title: string;
@@ -14,7 +17,8 @@ export interface Dictionary {
     description: string;
     description_2: string;
     description_3: string;
-    getStarted: string;
+    latestSummary: string;
+    appStore: string;
     scrollIndicator: string;
   };
   aiSaaS: {
@@ -25,7 +29,7 @@ export interface Dictionary {
     title: string;
     description: string;
   };
-  agentAsCompany: {
+  LatestSummary: {
     title: string;
     description: string;
     speakers: string;

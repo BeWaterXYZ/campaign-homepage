@@ -52,10 +52,10 @@ export function middleware(request: NextRequest) {
 //   return defaultLocale;
 // }
 
-// HINT: the file should tag here. 
+// 
 export const config = {
   matcher: [
-    // 跳过所有内部路径 (_next)
-    '/((?!_next|api|favicon.ico|logo.png|logo_ai_agent.png|logo_bodhi.png|logo_saas.svg|qr_code.jpg|file.svg|globe.svg|next.svg|vercel.svg|window.svg|fonts).*)',
+    // 跳过所有内部路径 (_next)、API 路由，以及所有带文件扩展名的静态资源
+    '/((?!_next|api|.*\..*).*)',
   ],
 }; 
